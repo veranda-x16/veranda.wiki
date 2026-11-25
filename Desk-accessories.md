@@ -6,7 +6,7 @@ as it was.
 
 | Accessory | What it does |
 |---|---|
-| [Calculator](Calculator) | a pocket calculator |
+| [Calculator](Calculator) | a scientific calculator |
 | [Note Pad](Note-Pad) | pages of short notes |
 | [Dex](Dex) | an address book |
 | [Calendar](Calendar) | a month, appointments and alarms |
