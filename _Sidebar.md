@@ -46,6 +46,7 @@
 **Music, games, BASIC**
 - [MOD Player](MOD-Player)
 - [SID Player](SID-Player)
+- [VIDKIT Player](VIDKIT-Player)
 - [Solitaire](Solitaire)
 - [Lighthouse Pinball](Lighthouse-Pinball)
 - [Harbour Walls](Harbour-Walls)

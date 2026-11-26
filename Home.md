@@ -37,7 +37,7 @@ Veranda.
 | Pictures | [Paint](Paint), [Colour Paint](Colour-Paint), [View](View) |
 | Organising | [Calendar](Calendar), [Dex](Dex) (addresses), [Note Pad](Note-Pad), [Photo and Text Manager](Photo-and-Text-Manager) |
 | System | [Preferences](Preferences), [Disk Tools](Disk-Tools), [About this X16](About-this-X16), [Veranda Update](Veranda-Update), [Archive](Archive) (C64 GEOS disk images), [FontEd](FontEd) |
-| Music | [MOD Player](MOD-Player), [SID Player](SID-Player) |
+| Music and video | [MOD Player](MOD-Player), [SID Player](SID-Player), [VIDKIT Player](VIDKIT-Player) (SPV video, WAV and ZCM audio) |
 | Games | [Solitaire](Solitaire), [Lighthouse Pinball](Lighthouse-Pinball), [Harbour Walls](Harbour-Walls), [geoChess](geoChess) |
 | Programming | [VeraBASIC](VeraBASIC) |
 
