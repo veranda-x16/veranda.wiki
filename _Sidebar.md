@@ -10,10 +10,12 @@
 - [BASIC and back](BASIC-and-back)
 - [Help on the X16](Help-on-the-X16)
 
-**Programs**
+**Writing and numbers**
 - [Veranda Write](Veranda-Write)
 - [Veranda Edit](Veranda-Edit)
 - [Veranda Calc](Veranda-Calc)
+
+**Programs**
 - [Paint](Paint)
 - [Colour Paint](Colour-Paint)
 - [View](View)

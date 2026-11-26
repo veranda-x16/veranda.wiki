@@ -17,6 +17,10 @@ build it, or change it, start here.
   tiles, colour icons, overlays): [docs/APPFORMAT.md](https://github.com/veranda-x16/veranda/blob/main/docs/APPFORMAT.md).
 - **The network** for programs (`vrnet`: TCP through the Wi-Fi modem):
   [docs/NET.md](https://github.com/veranda-x16/veranda/blob/main/docs/NET.md).
+- **AI help on a program's text** (ask Veranda Ask to rewrite,
+  shorten, correct, translate or summarise a text, or answer a question
+  about it, with the user's own sign-in): the request files in
+  [docs/AIREQ.md](https://github.com/veranda-x16/veranda/blob/main/docs/AIREQ.md).
 
 ## Build Veranda
 
