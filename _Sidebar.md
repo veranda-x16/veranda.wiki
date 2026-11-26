@@ -45,6 +45,7 @@
 
 **Music, games, BASIC**
 - [MOD Player](MOD-Player)
+- [MIDI Player](MIDI-Player)
 - [SID Player](SID-Player)
 - [VIDKIT Player](VIDKIT-Player)
 - [Solitaire](Solitaire)
