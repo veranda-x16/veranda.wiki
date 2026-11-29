@@ -46,6 +46,7 @@
 **Music, games, BASIC**
 - [MOD Player](MOD-Player)
 - [MIDI Player](MIDI-Player)
+- [Veranda Composer](Veranda-Composer)
 - [SID Player](SID-Player)
 - [VIDKIT Player](VIDKIT-Player)
 - [Solitaire](Solitaire)
