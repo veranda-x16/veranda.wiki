@@ -2,27 +2,35 @@
 
 **Getting started**
 - [Installing](Installing)
+- [Veranda Shop](Shop)
 - [The desktop](The-desktop)
 - [Your first letter](Your-first-letter)
 - [Files and folders](Files-and-folders)
 - [Date and time](Date-and-time)
 - [Preferences](Preferences)
-- [BASIC and back](BASIC-and-back)
 - [Help on the X16](Help-on-the-X16)
+
+**News and lessons**
+- [What's new](Whats-new)
+- [Your first song](Your-first-song)
 
 **Writing and numbers**
 - [Veranda Write](Veranda-Write)
 - [Veranda Edit](Veranda-Edit)
 - [Veranda Calc](Veranda-Calc)
+- [Veranda PDF](PDF)
 
 **Programs**
 - [Paint](Paint)
 - [Colour Paint](Colour-Paint)
 - [View](View)
+- [Veranda Pictures](Pictures)
 - [Archive](Archive)
 - [FontEd](FontEd)
 - [Disk Tools](Disk-Tools)
 - [About this X16](About-this-X16)
+- [Veranda Console](Console)
+- [Veranda Web](Web)
 
 **Desk accessories**
 - [Overview](Desk-accessories)
@@ -41,7 +49,11 @@
 - [Veranda Gemini](Veranda-Gemini)
 - [Veranda Claude](Veranda-Claude)
 - [Veranda Ask](Veranda-Ask)
+- [Veranda Radio](Radio)
 - [Veranda Update](Veranda-Update)
+
+**Maps**
+- [Veranda Maps](Maps)
 
 **Music, games, BASIC**
 - [MOD Player](MOD-Player)
@@ -57,6 +69,7 @@
 
 **Reference**
 - [Keyboard shortcuts](Keyboard-shortcuts)
+- [BASIC and back](BASIC-and-back)
 - [Troubleshooting and FAQ](Troubleshooting)
 - [For developers](For-developers)
 - [Licences](Licences)
