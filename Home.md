@@ -11,9 +11,10 @@ Veranda.
 
 ![The Veranda desktop](https://raw.githubusercontent.com/wiki/veranda-x16/veranda/img/desktop-icons.png)
 
-New in Veranda 1.0.6: Veranda Shop, Veranda Web, Console, Pictures and
-PDF, Shut down, a screen saver, folders for the programs, the same keys
-in every program and more. See [What's new](Whats-new).
+New in Veranda 1.0.7: many fixes, Quit Veranda asks first, Composer's
+samples at 512 KB and faster sound import. In 1.0.6: Veranda Shop,
+Veranda Web, Console, Pictures and PDF, Shut down, a screen saver and
+folders for the programs. See [What's new](Whats-new).
 
 ## Start here
 
@@ -83,7 +84,7 @@ Veranda can go online through TexElec's Serial & ESP32 Network Card
 
 ## About this manual
 
-This manual describes **Veranda 1.0.6**, with the
+This manual describes **Veranda 1.0.7**, with the
 **Sunroom** look (the default style).
 
 Veranda is MIT-licensed. Copyright (c) 2026 Marcin Spoczynski.
