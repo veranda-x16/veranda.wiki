@@ -67,9 +67,13 @@
 - [geoChess](geoChess)
 - [VeraBASIC](VeraBASIC)
 
+**Programming**
+- [Pixel Editor](Pixel-Editor)
+
 **Reference**
 - [Keyboard shortcuts](Keyboard-shortcuts)
 - [BASIC and back](BASIC-and-back)
 - [Troubleshooting and FAQ](Troubleshooting)
 - [For developers](For-developers)
+- [Veranda Asm](Veranda-Asm)
 - [Licences](Licences)

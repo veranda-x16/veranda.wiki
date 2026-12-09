@@ -11,10 +11,10 @@ Veranda.
 
 ![The Veranda desktop](https://raw.githubusercontent.com/wiki/veranda-x16/veranda/img/desktop-icons.png)
 
-New in Veranda 1.0.7: many fixes, Quit Veranda asks first, Composer's
-samples at 512 KB and faster sound import. In 1.0.6: Veranda Shop,
-Veranda Web, Console, Pictures and PDF, Shut down, a screen saver and
-folders for the programs. See [What's new](Whats-new).
+New in Veranda 1.0.8: Pixel Editor (icons, sprites, tiles, tile maps)
+and Veranda Asm on the X16, compiled VeraBASIC programs, an easier SDK,
+and a MIDI card no longer taken for the modem. In 1.0.7: many fixes and
+Quit Veranda asks first. See [What's new](Whats-new).
 
 ## Start here
 
@@ -46,7 +46,7 @@ folders for the programs. See [What's new](Whats-new).
 | System | [Preferences](Preferences), [Disk Tools](Disk-Tools), [About this X16](About-this-X16), [Veranda Update](Veranda-Update), [Veranda Shop](Shop) (the optional programs), [Archive](Archive) (C64 GEOS disk images), [FontEd](FontEd) |
 | Music and video | [MOD Player](MOD-Player), [MIDI Player](MIDI-Player) (MIDI and ZSM), [Veranda Radio](Radio) (chip music, ZSM and MIDI from the web), [Veranda Composer](Veranda-Composer) (loops on the YM2151), [SID Player](SID-Player), [VIDKIT Player](VIDKIT-Player) (SPV video, WAV and ZCM audio) |
 | Games | [Solitaire](Solitaire), [Lighthouse Pinball](Lighthouse-Pinball), [Harbour Walls](Harbour-Walls), [geoChess](geoChess) |
-| Programming | [VeraBASIC](VeraBASIC), [Veranda Console](Console) (BASIC at once, DOS commands) |
+| Programming | [VeraBASIC](VeraBASIC), [Veranda Console](Console) (BASIC at once, DOS commands), [Veranda Asm](Veranda-Asm) (65C02 assembly into Veranda programs) |
 
 The programs of the last three rows (and Veranda Chat, Claude, Ask,
 Gemini and Gopher) are **optional**: a release's main package leaves
@@ -84,7 +84,7 @@ Veranda can go online through TexElec's Serial & ESP32 Network Card
 
 ## About this manual
 
-This manual describes **Veranda 1.0.7**, with the
+This manual describes **Veranda 1.0.8**, with the
 **Sunroom** look (the default style).
 
 Veranda is MIT-licensed. Copyright (c) 2026 Marcin Spoczynski.
