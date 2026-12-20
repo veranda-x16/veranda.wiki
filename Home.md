@@ -11,10 +11,10 @@ Veranda.
 
 ![The Veranda desktop](https://raw.githubusercontent.com/wiki/veranda-x16/veranda/img/desktop-icons.png)
 
-New in Veranda 1.0.8: Pixel Editor (icons, sprites, tiles, tile maps)
-and Veranda Asm on the X16, compiled VeraBASIC programs, an easier SDK,
-and a MIDI card no longer taken for the modem. In 1.0.7: many fixes and
-Quit Veranda asks first. See [What's new](Whats-new).
+New in Veranda 1.1.0: Veranda File Share (the SD card on your home
+network), internet radio in Veranda Radio, the FujiNet games, Veranda
+Edit for every UTF-8 text and a Game Kit for developers. In 1.0.8:
+Pixel Editor and Veranda Asm. See [What's new](Whats-new).
 
 ## Start here
 
@@ -43,9 +43,9 @@ Quit Veranda asks first. See [What's new](Whats-new).
 | Numbers | [Veranda Calc](Veranda-Calc) (a spreadsheet), [Calculator](Calculator) |
 | Pictures | [Veranda Pictures](Pictures), [Paint](Paint), [Colour Paint](Colour-Paint), [View](View) |
 | Organising | [Calendar](Calendar), [Dex](Dex) (addresses), [Note Pad](Note-Pad), [Photo and Text Manager](Photo-and-Text-Manager) |
-| System | [Preferences](Preferences), [Disk Tools](Disk-Tools), [About this X16](About-this-X16), [Veranda Update](Veranda-Update), [Veranda Shop](Shop) (the optional programs), [Archive](Archive) (C64 GEOS disk images), [FontEd](FontEd) |
+| System | [Preferences](Preferences), [Disk Tools](Disk-Tools), [About this X16](About-this-X16), [Veranda Update](Veranda-Update), [Veranda Shop](Shop) (the optional programs), [Veranda File Share](Veranda-File-Share) (the card on the network: copy files from a PC), [Archive](Archive) (C64 GEOS disk images), [FontEd](FontEd) |
 | Music and video | [MOD Player](MOD-Player), [MIDI Player](MIDI-Player) (MIDI and ZSM), [Veranda Radio](Radio) (chip music, ZSM and MIDI from the web), [Veranda Composer](Veranda-Composer) (loops on the YM2151), [SID Player](SID-Player), [VIDKIT Player](VIDKIT-Player) (SPV video, WAV and ZCM audio) |
-| Games | [Solitaire](Solitaire), [Lighthouse Pinball](Lighthouse-Pinball), [Harbour Walls](Harbour-Walls), [geoChess](geoChess) |
+| Games | [Solitaire](Solitaire), [Lighthouse Pinball](Lighthouse-Pinball), [Harbour Walls](Harbour-Walls), [geoChess](geoChess), [FujiNet games](Games-Lobby) (beta: the Games Lobby, Five Card Stud, Fujitzee, Sea Battle, Texas Hold'em, Blackjack, Fujirkle and FujiBarrage with players on other 8-bit computers, and Syn-Ack Wire) |
 | Programming | [VeraBASIC](VeraBASIC), [Veranda Console](Console) (BASIC at once, DOS commands), [Veranda Asm](Veranda-Asm) (65C02 assembly into Veranda programs) |
 
 The programs of the last three rows (and Veranda Chat, Claude, Ask,
@@ -62,6 +62,9 @@ Veranda can go online through TexElec's Serial & ESP32 Network Card
 (a Wi-Fi modem).
 
 - [Network setup](Network-setup): the card, Wi-Fi, TLS, security.
+- [Veranda Zimodem](Veranda-Zimodem): the optional modem firmware
+  (File Share and internet radio need it), and [Flashing the
+  modem](Flashing-the-modem), step by step.
 - [Term](Term): a terminal for BBSes and Telnet.
 - [Veranda Web](Web): web pages, search, forms and pictures.
 - [Veranda Maps](Maps): OpenStreetMap's maps, search for places, places kept.
@@ -84,7 +87,7 @@ Veranda can go online through TexElec's Serial & ESP32 Network Card
 
 ## About this manual
 
-This manual describes **Veranda 1.0.8**, with the
+This manual describes **Veranda 1.1.0**, with the
 **Sunroom** look (the default style).
 
 Veranda is MIT-licensed. Copyright (c) 2026 Marcin Spoczynski.
